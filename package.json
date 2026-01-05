@@ -1,0 +1,22 @@
+{
+  "name": "guestpass",
+  "version": "1.0.0",
+  "description": "WiFi QR Code Generator",
+  "main": "server.ts",
+  "type": "module",
+  "scripts": {
+    "start": "node --experimental-strip-types server.ts"
+  },
+  "dependencies": {
+    "express": "^4.21.1",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.1",
+    "@types/qrcode": "^1.5.5"
+  },
+  "engines": {
+    "node": ">=23.0.0"
+  }
+}
